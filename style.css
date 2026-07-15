@@ -1,0 +1,72 @@
+.logo{
+    font-size: 25px;
+    font-weight: bold;
+margin-left: 20px;
+margin-top: 15px;
+padding-right: 550px;
+
+
+
+}
+
+
+
+.navbar{
+
+color: azure;
+background-color: black;
+height: 60px;
+width: 1050px;
+border-radius: 20px;
+display: inline-flex;
+
+
+}
+.nav-links a{
+    margin-left: 10px;
+    margin-top: 1px;
+    text-decoration:none ;
+    color: white;
+    font-size: 18px;
+    align-items: center;
+    display: inline-flex;
+    
+}
+.nav-links a:hover{
+    color: orangered;
+}
+
+
+
+
+  
+  ul {
+    list-style: none;
+    display: inline-flex;
+}
+
+li {
+    display: inline-block;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+
+
+.b{
+
+height: 10px;
+}
+body{
+background-color: turquoise;
+text-align: center;
+
+
+}
+
+
+
+
+
+
+
